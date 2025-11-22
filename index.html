@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TD SYNNEX - VR</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style id="aura-editor-visibility-style">
+    .invisible { visibility: hidden !important; }
+  </style>
+  <style>
+    .border-gradient {
+      position: relative;
+    }
+    .border-gradient::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      padding: 1px;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      mask: linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      background: linear-gradient(225deg,
+        rgba(255, 255, 255, 0.05) 0%,
+        rgba(255, 255, 255, 0.15) 50%,
+        rgba(255, 255, 255, 0.05) 100%);
+    }
+  </style>
+  <style>
+    @keyframes fadeSlideIn {
+      0% {
+        opacity: 0;
+        transform: translateY(5px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-in-panel {
+        animation: fadeSlideIn 0.4s ease-out both;
+    }
+  </style>
+  <meta name="disabled-font-classes" content="font-roboto,font-montserrat,font-poppins,font-playfair,font-instrument-serif,font-merriweather,font-bricolage,font-jakarta,font-manrope,font-space-grotesk,font-work-sans,font-pt-serif,font-geist-mono,font-space-mono,font-quicksand,font-nunito">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap">
+  <style id="all-fonts-style-font-geist">
+    .font-geist { font-family: 'Geist', sans-serif !important; }
+  </style>
+  <style>
+    @keyframes pulseGlow {
+      0% { opacity: 0.6; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.05); }
+      100% { opacity: 0.6; transform: scale(0.9); }
+    }
+    .aura-ambient {
+      animation: pulseGlow 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="text-slate-200 bg-gradient-to-b from-[#002f34] via-[#005758]/80 to-[#001b1f] h-full" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;">
+  <div class="fixed -z-10 w-full h-screen bg-gradient-to-br from-[#001b1f] via-[#005758]/60 to-[#24B9D5]/15 top-0"></div>
+  <div class="aura-background-component fixed -z-0 mix-blend-screen w-full h-screen top-0">
+    <div class="aura-background-component top-0 w-full -z-10 absolute h-full">
+      <div data-us-project="inzENTvhzS9plyop7Z6g" class="absolute w-full h-full left-0 top-0 -z-10"></div>
+      <script type="text/javascript">
+        !function(){if(!window.UnicornStudio){window.UnicornStudio={isInitialized:!1};var i=document.createElement("script");i.src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js",i.onload=function(){window.UnicornStudio.isInitialized||(UnicornStudio.init(),window.UnicornStudio.isInitialized=!0)},(document.head || document.body).appendChild(i)}}();
+      </script>
+    </div>
+  </div>
+  <main class="lg:max-w-[1600px] sm:px-6 max-w-[1500px] mr-auto ml-auto pt-8 pr-4 pb-0 pl-4 relative">
+      <div class="pointer-events-none absolute inset-0">
+      <div class="aura-ambient absolute -top-40 left-1/4 h-[480px] w-[480px] bg-gradient-to-br from-[#24B9D5]/60 via-transparent to-transparent blur-[160px] opacity-60"></div>
+      <div class="aura-ambient absolute top-20 -right-20 h-[360px] w-[360px] bg-gradient-to-br from-[#005758]/50 via-transparent to-transparent blur-[160px] opacity-60"></div>
+    </div>
+    <div class="border-gradient before:rounded-[28px] [animation:fadeSlideIn_0.5s_ease-out_0.05s_both] xl:bg-neutral-900/70 bg-neutral-900/70 rounded-[28px] overflow-hidden mr-auto ml-auto shadow-[0_20px_120px_-20px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+      <div class="relative z-50 flex sm:px-6 border-white/5 border-b pt-3 pr-4 pb-3 pl-4 items-center justify-between [animation:fadeSlideIn_0.5s_ease-out_0.1s_both]">
+          <div class="flex gap-2 items-center [animation:fadeSlideIn_0.5s_ease-out_0.15s_both]">
+          <div class="flex gap-2 items-center">
+            <span class="h-3.5 w-3.5 rounded-full bg-red-500/90"></span>
+            <span class="h-3.5 w-3.5 rounded-full bg-amber-400/90"></span>
+            <span class="h-3.5 w-3.5 rounded-full bg-emerald-500/90"></span>
+          </div>
+            <a href="#" class="ml-2 inline-flex items-center justify-start opacity-90 hover:opacity-100 transition-opacity gap-1">
+              <img src="td-synnex-logo-rgb.png" alt="TD SYNNEX" class="h-5 object-contain" />
+            </a>
+        </div>
+        <div class="flex items-center gap-2 sm:gap-3 [animation:fadeSlideIn_0.5s_ease-out_0.2s_both]">
+          <div class="hidden md:flex items-center gap-2 rounded-full border-gradient before:rounded-full bg-white/5 px-3 py-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search w-4 h-4 text-slate-400"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+            <input placeholder="Search invoices, claims, SN..." class="w-48 bg-transparent text-sm placeholder:text-slate-500 focus:outline-none">
+          </div>
+          <button id="toggleSidebar" class="inline-flex md:hidden items-center gap-2 rounded-full border-gradient before:rounded-full bg-white/5 px-3 py-1.5 text-sm font-geist">
+            <svg xmlns="24" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="panel-left-open" class="lucide lucide-panel-left-open w-4 h-4"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 3v18"></path><path d="m14 9 3 3-3 3"></path></svg>
+            Menu
+          </button>
+          <button class="hidden sm:inline-flex items-center gap-2 rounded-full border-gradient before:rounded-full bg-white/5 px-3 py-1.5 text-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4 text-emerald-400"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            <span class="hidden sm:inline font-geist">New Claim</span>
+          </button>
+          <button class="inline-flex items-center justify-center rounded-full border-gradient before:rounded-full bg-white/5 p-2">
+            <img class="h-6 w-6 rounded-full object-cover" src="bpa-badge.png" alt="avatar">
+          </button>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-[280px_1fr]">
+        <aside class="hidden md:block border-white/5 border-r" id="sidebar">
+          <div class="p-4 sm:p-6">
+              <div class="mb-6 [animation:fadeSlideIn_0.5s_ease-out_0.25s_both]">
+                <h1 class="text-[22px] sm:text-2xl text-white tracking-tighter font-geist font-semibold">Vendor Receivables</h1>
+              </div>
+            <nav class="space-y-8">
+              <div class="[animation:fadeSlideIn_0.5s_ease-out_0.3s_both]">
+                <p class="mb-3 text-xs uppercase tracking-wider text-slate-400 font-geist font-medium px-3">Operations</p>
+                <ul class="space-y-1">
+                  <li>
+                    <a href="#" data-section="dashboard" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" class="lucide lucide-layout-grid w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Dashboard
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" data-section="invoices" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Invoices
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" data-section="vendors" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Vendors
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" data-section="claims" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="clipboard-list" class="lucide lucide-clipboard-list w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Claims
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="[animation:fadeSlideIn_0.5s_ease-out_0.4s_both]">
+                <p class="mb-3 text-xs uppercase tracking-wider text-slate-400 font-geist font-medium px-3">Finance</p>
+                <ul class="space-y-1">
+                  <li>
+                    <a href="#" data-section="aging" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="pie-chart" class="lucide lucide-pie-chart w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Aging Reports
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" data-section="provision" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" class="lucide lucide-layers w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Provision
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" data-section="reminders" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="bell" class="lucide lucide-bell w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"></svg>
+                      Reminders
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="[animation:fadeSlideIn_0.5s_ease-out_0.5s_both]">
+                <p class="mb-3 text-xs uppercase tracking-wider text-slate-400 font-geist font-medium px-3">Monthly Target</p>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400 rotate-45"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                      <span class="text-sm font-medium text-white font-geist">Collections</span>
+                    </div>
+                    <span class="text-xs font-medium text-cyan-400">82%</span>
+                  </div>
+                  <div class="h-1.5 w-full rounded-full bg-white/10 mb-2">
+                    <div class="h-full w-[82%] rounded-full bg-cyan-400"></div>
+                  </div>
+                  <div class="flex items-center justify-between text-[10px] text-slate-400 font-mono">
+                    <span>$820k</span>
+                    <span>$1.0M Goal</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-1 [animation:fadeSlideIn_0.5s_ease-out_0.55s_both]">
+                <a href="#" data-section="settings" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" class="lucide lucide-settings w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                  Settings
+                </a>
+                <a href="#" data-section="help" class="nav-section group flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 font-geist transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="help-circle" class="lucide lucide-help-circle w-4 h-4 text-slate-400 group-hover:text-slate-200 transition-colors"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+                  Help Center
+                </a>
+              </div>
+            </nav>
+          </div>
+          <div class="sm:p-6 border-white/5 border-t mt-auto pt-4 pr-4 pb-4 pl-4 [animation:fadeSlideIn_0.5s_ease-out_0.5s_both]">
+            <div class="flex items-center gap-3 rounded-xl bg-white/5 p-3 border-gradient before:rounded-xl">
+              <img class="h-9 w-9 rounded-lg object-cover" src="profile.jpg" alt="profile">
+              <div class="min-w-0">
+                <p class="text-sm font-medium text-white truncate font-geist">Jorge Espigares</p>
+                <p class="text-xs text-slate-400 truncate font-geist">Jorge.Espigares@tdsynnex.com</p>
+              </div>
+              <button class="ml-auto inline-flex items-center justify-center rounded-md border-gradient before:rounded-md bg-white/5 p-1.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out w-4 h-4 text-slate-400"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg>
+              </button>
+            </div>
+          </div>
+        </aside>
+        <section class="relative">
+          <div class="relative h-full min-h-full flex flex-col">
+            <div class="flex-1 sm:px-8 overflow-y-auto pt-8 pr-4 pb-8 pl-4 space-y-8">
+              <div class="relative z-20 flex flex-col gap-4 [animation:fadeSlideIn_0.5s_ease-out_0.55s_both]">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <p class="text-xs uppercase tracking-widest text-slate-400 font-geist">Operations | Vendor Receivables</p>
+                    <h2 class="text-2xl font-semibold text-white font-geist">Monthly performance summary</h2>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300 font-geist">
+                      <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                      Live data stream
+                    </div>
+                    <div class="relative" id="filtersDropdown">
+                      <button class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs uppercase tracking-wide text-slate-200 font-geist transition hover:border-emerald-300" type="button">
+                        <span>Active filters</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-3.5 h-3.5 text-slate-300"><path d="m6 9 2 2 2-2m0-4-2-2-2 2"></path></svg>
+                      </button>
+                      <div class="absolute right-0 z-50 mt-2 w-56 rounded-2xl border border-white/10 bg-[#09090b] p-3 shadow-2xl text-[11px] text-slate-300 font-geist hidden" id="filtersPanel">
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500">Region</p>
+                        <div class="mt-1 grid gap-1">
+                          <div class="rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white font-semibold flex items-center justify-between">
+                            <span>Iberia</span>
+                            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                          </div>
+                          <div class="rounded-xl border border-white/5 bg-white/5 px-3 py-2 text-sm text-slate-300 flex items-center justify-between">
+                            <span>Benelux</span>
+                            <span class="text-[10px] text-emerald-300 uppercase">up next</span>
+                          </div>
+                          <div class="rounded-xl border border-white/5 bg-white/5 px-3 py-2 text-sm text-slate-300 flex items-center justify-between">
+                            <span>UK & Ireland</span>
+                            <span class="text-[10px] text-emerald-300 uppercase">up next</span>
+                          </div>
+                          <div class="rounded-xl border border-white/5 bg-white/5 px-3 py-2 text-sm text-slate-300 flex items-center justify-between">
+                            <span>France</span>
+                            <span class="text-[10px] text-emerald-300 uppercase">up next</span>
+                          </div>
+                          <div class="rounded-xl border border-white/5 bg-white/5 px-3 py-2 text-sm text-slate-300 flex items-center justify-between">
+                            <span>Nordics</span>
+                            <span class="text-[10px] text-emerald-300 uppercase">up next</span>
+                          </div>
+                        </div>
+                        <p class="mt-3 text-[10px] uppercase tracking-widest text-slate-500">Company code</p>
+                        <div class="mt-1 space-y-1">
+                          <div class="flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-3 py-2">
+                            <span>40 – Spain</span>
+                            <span class="text-emerald-300 text-xs">active</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/10 bg-black/40 px-3 py-2">
+                            <span>41 – Portugal</span>
+                            <span class="text-slate-400 text-xs">standby</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>12 – Belgium</span>
+                            <span class="text-slate-400 text-xs">benelux</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>18 – Netherlands</span>
+                            <span class="text-slate-400 text-xs">benelux</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>14 – UK</span>
+                            <span class="text-slate-400 text-xs">UK</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>15 – Ireland</span>
+                            <span class="text-slate-400 text-xs">UK</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>43 – France</span>
+                            <span class="text-slate-400 text-xs">France</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>19 – Finland</span>
+                            <span class="text-slate-400 text-xs">Nordics</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>22 – Sweden</span>
+                            <span class="text-slate-400 text-xs">Nordics</span>
+                          </div>
+                          <div class="flex items-center justify-between rounded-xl border border-white/5 bg-white/5 px-3 py-2">
+                            <span>23 – Denmark</span>
+                            <span class="text-slate-400 text-xs">Nordics</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-full border border-slate-500/40 bg-slate-500/20 px-3 py-1 text-[11px] text-white">Region: Iberia</span>
+                  <span class="rounded-full border border-slate-500/40 bg-slate-500/20 px-3 py-1 text-[11px] text-white">Company code 40 (Spain)</span>
+                  <span class="rounded-full border border-slate-500/40 bg-slate-500/20 px-3 py-1 text-[11px] text-white">Company code 41 (Portugal)</span>
+                </div>
+              </div>
+                <div class="space-y-6" id="content-container">
+                  <!-- Dashboard Content (Default) -->
+                  <div data-section="dashboard" class="tab-panel space-y-6">
+                    <div class="grid gap-6 md:grid-cols-3">
+                      <!-- Open Claims -->
+                      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 shadow-2xl backdrop-blur-lg hover:bg-white/10 transition-colors">
+                        <p class="text-xs uppercase tracking-widest text-slate-400 font-geist">Open Claims</p>
+                        <h3 class="mt-2 text-2xl font-semibold text-white font-geist">142</h3>
+                        <div class="mt-4 flex items-center gap-2">
+                          <span class="inline-flex items-center justify-center rounded-full bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-400 ring-1 ring-inset ring-emerald-500/20">+5.2%</span>
+                          <span class="text-[11px] text-slate-400">vs last month</span>
+                        </div>
+                      </div>
+
+                      <!-- Pending Provision -->
+                      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 shadow-2xl backdrop-blur-lg hover:bg-white/10 transition-colors">
+                        <p class="text-xs uppercase tracking-widest text-slate-400 font-geist">Pending Provision</p>
+                        <h3 class="mt-2 text-2xl font-semibold text-white font-geist">$850k</h3>
+                        <div class="mt-4 flex items-center gap-2">
+                          <span class="inline-flex items-center justify-center rounded-full bg-amber-500/10 px-2 py-0.5 text-xs font-medium text-amber-400 ring-1 ring-inset ring-amber-500/20">+1.8%</span>
+                          <span class="text-[11px] text-slate-400">vs last month</span>
+                        </div>
+                      </div>
+
+                      <!-- Total Exposure -->
+                      <div class="rounded-2xl border border-white/10 bg-white/5 p-4 shadow-2xl backdrop-blur-lg hover:bg-white/10 transition-colors">
+                        <p class="text-xs uppercase tracking-widest text-slate-400 font-geist">Total Exposure</p>
+                        <h3 class="mt-2 text-2xl font-semibold text-white font-geist">$2.8M</h3>
+                        <div class="mt-4 h-1.5 w-full rounded-full bg-white/10">
+                          <div class="h-full w-[65%] rounded-full bg-gradient-to-r from-sky-400 to-cyan-300"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                      <!-- Main Chart Section -->
+                      <div class="col-span-2 rounded-3xl border border-white/10 bg-black/40 p-6 shadow-2xl backdrop-blur-lg relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-4 opacity-20">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-500"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                        </div>
+                        <div class="flex items-center justify-between mb-6 relative z-10">
+                          <div>
+                            <h3 class="text-lg font-semibold text-white font-geist">Claims Velocity</h3>
+                            <p class="text-xs text-slate-400">Inflow vs Resolution (Last 6 Months)</p>
+                          </div>
+                          <div class="flex gap-2">
+                            <span class="px-2 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-[10px] font-medium border border-emerald-500/20">Inflow</span>
+                            <span class="px-2 py-1 rounded-lg bg-sky-500/10 text-sky-400 text-[10px] font-medium border border-sky-500/20">Resolved</span>
+                          </div>
+                        </div>
+                        <div class="h-56 w-full flex items-end gap-3 relative z-10">
+                            <!-- Fake Chart Bars -->
+                            <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/30 rounded-t-sm h-[40%] group-hover:bg-emerald-400/40 transition-all"></div>
+                                <div class="w-full bg-sky-500/30 rounded-b-sm h-[35%] group-hover:bg-sky-400/40 transition-all"></div>
+                                <p class="text-[10px] text-center text-slate-500 mt-1">May</p>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/30 rounded-t-sm h-[55%] group-hover:bg-emerald-400/40 transition-all"></div>
+                                <div class="w-full bg-sky-500/30 rounded-b-sm h-[45%] group-hover:bg-sky-400/40 transition-all"></div>
+                                <p class="text-[10px] text-center text-slate-500 mt-1">Jun</p>
+                            </div>
+                            <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/30 rounded-t-sm h-[45%] group-hover:bg-emerald-400/40 transition-all"></div>
+                                <div class="w-full bg-sky-500/30 rounded-b-sm h-[50%] group-hover:bg-sky-400/40 transition-all"></div>
+                                <p class="text-[10px] text-center text-slate-500 mt-1">Jul</p>
+                            </div>
+                             <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/30 rounded-t-sm h-[65%] group-hover:bg-emerald-400/40 transition-all"></div>
+                                <div class="w-full bg-sky-500/30 rounded-b-sm h-[60%] group-hover:bg-sky-400/40 transition-all"></div>
+                                <p class="text-[10px] text-center text-slate-500 mt-1">Aug</p>
+                            </div>
+                             <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/30 rounded-t-sm h-[80%] group-hover:bg-emerald-400/40 transition-all"></div>
+                                <div class="w-full bg-sky-500/30 rounded-b-sm h-[75%] group-hover:bg-sky-400/40 transition-all"></div>
+                                <p class="text-[10px] text-center text-slate-500 mt-1">Sep</p>
+                            </div>
+                             <div class="flex-1 flex flex-col justify-end gap-1 group h-full">
+                                <div class="w-full bg-emerald-500/80 rounded-t-sm h-[70%] group-hover:bg-emerald-400 transition-all shadow-[0_0_15px_rgba(16,185,129,0.5)]"></div>
+                                <div class="w-full bg-sky-500/80 rounded-b-sm h-[65%] group-hover:bg-sky-400 transition-all shadow-[0_0_15px_rgba(14,165,233,0.5)]"></div>
+                                <p class="text-[10px] text-center text-white font-bold mt-1">Oct</p>
+                            </div>
+                        </div>
+                      </div>
+
+                      <!-- Activity Feed / Urgent -->
+                      <div class="rounded-3xl border border-white/10 bg-black/40 p-0 shadow-2xl backdrop-blur-lg flex flex-col">
+                         <div class="p-5 border-b border-white/5 flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white font-geist">Live Operations</h3>
+                            <span class="relative flex h-2.5 w-2.5">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-rose-500"></span>
+                            </span>
+                         </div>
+                         <div class="flex-1 overflow-y-auto p-4 space-y-3 custom-scrollbar">
+                            <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/5 transition-colors cursor-pointer group">
+                                <div class="mt-1 bg-rose-500/10 p-1.5 rounded-lg text-rose-400 border border-rose-500/20 group-hover:border-rose-500/40">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y2="16"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white font-medium">SLA Breach Risk</p>
+                                    <p class="text-[10px] text-slate-400">Claim #4920 from TechSol is approaching 48h limit.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/5 transition-colors cursor-pointer group">
+                                <div class="mt-1 bg-amber-500/10 p-1.5 rounded-lg text-amber-400 border border-amber-500/20 group-hover:border-amber-500/40">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white font-medium">New Batch Upload</p>
+                                    <p class="text-[10px] text-slate-400">50 invoices received from Global Logistics.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/5 transition-colors cursor-pointer group">
+                                <div class="mt-1 bg-emerald-500/10 p-1.5 rounded-lg text-emerald-400 border border-emerald-500/20 group-hover:border-emerald-500/40">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white font-medium">Provision Cleared</p>
+                                    <p class="text-[10px] text-slate-400">$120k released for Q3 adjustment.</p>
+                                </div>
+                            </div>
+                         </div>
+                         <div class="p-3 border-t border-white/5 text-center">
+                            <button class="text-[10px] text-slate-400 hover:text-white transition">View All Activity</button>
+                         </div>
+                      </div>
+                    </div>
+                    
+                    <!-- Bottom Stats Row -->
+                    <div class="pt-6 border-t border-white/5 grid gap-6 md:grid-cols-4">
+                        <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col justify-between group hover:bg-white/10 transition-colors">
+                            <div class="flex justify-between items-start">
+                                <span class="text-[10px] uppercase tracking-widest text-slate-500">Avg Cycle Time</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-slate-500 group-hover:text-emerald-400 transition-colors"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div class="mt-2">
+                                <span class="text-xl font-bold text-white font-geist">4.2 Days</span>
+                                <span class="text-[10px] text-emerald-400 ml-2">-0.5d</span>
+                            </div>
+                        </div>
+                         <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col justify-between group hover:bg-white/10 transition-colors">
+                            <div class="flex justify-between items-start">
+                                <span class="text-[10px] uppercase tracking-widest text-slate-500">Auto-Resolved</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-slate-500 group-hover:text-sky-400 transition-colors"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m7.8 16.2-2.9 2.9"/><path d="M6 12H2"/><path d="m7.8 7.8-2.9-2.9"/><circle cx="12" cy="12" r="3"/></svg>
+                            </div>
+                            <div class="mt-2">
+                                <span class="text-xl font-bold text-white font-geist">68%</span>
+                                <span class="text-[10px] text-emerald-400 ml-2">+2%</span>
+                            </div>
+                        </div>
+                         <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col justify-between group hover:bg-white/10 transition-colors">
+                            <div class="flex justify-between items-start">
+                                <span class="text-[10px] uppercase tracking-widest text-slate-500">Disputed</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-slate-500 group-hover:text-rose-400 transition-colors"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                            </div>
+                            <div class="mt-2">
+                                <span class="text-xl font-bold text-white font-geist">12</span>
+                                <span class="text-[10px] text-rose-400 ml-2">+3</span>
+                            </div>
+                        </div>
+                         <div class="rounded-2xl border border-white/10 bg-white/5 p-4 flex flex-col justify-between group hover:bg-white/10 transition-colors">
+                            <div class="flex justify-between items-start">
+                                <span class="text-[10px] uppercase tracking-widest text-slate-500">Vendor Health</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-slate-500 group-hover:text-emerald-400 transition-colors"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                            </div>
+                            <div class="mt-2">
+                                <span class="text-xl font-bold text-white font-geist">94%</span>
+                                <span class="text-[10px] text-slate-400 ml-2">Stable</span>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+
+                  <!-- Invoices Content -->
+                  <div data-section="invoices" class="tab-panel hidden space-y-6">
+                    <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-2xl backdrop-blur-lg">
+                      <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-lg font-semibold text-white font-geist">Recent Invoices</h3>
+                        <button class="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300 hover:bg-white/20">View All</button>
+                      </div>
+                      <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm text-slate-400">
+                          <thead class="text-xs uppercase text-slate-500 font-geist">
+                            <tr>
+                              <th class="px-4 py-3 font-medium">Invoice ID</th>
+                              <th class="px-4 py-3 font-medium">Vendor</th>
+                              <th class="px-4 py-3 font-medium">Date</th>
+                              <th class="px-4 py-3 font-medium">Amount</th>
+                              <th class="px-4 py-3 font-medium">Status</th>
+                            </tr>
+                          </thead>
+                          <tbody class="divide-y divide-white/5">
+                            <tr class="hover:bg-white/5 transition-colors">
+                              <td class="px-4 py-3 font-medium text-white">INV-2024-001</td>
+                              <td class="px-4 py-3">TechSolutions Inc.</td>
+                              <td class="px-4 py-3">Oct 24, 2024</td>
+                              <td class="px-4 py-3 text-white">$12,500.00</td>
+                              <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-emerald-500/10 px-2 py-1 text-xs font-medium text-emerald-400 ring-1 ring-inset ring-emerald-500/20">Paid</span></td>
+                            </tr>
+                            <tr class="hover:bg-white/5 transition-colors">
+                              <td class="px-4 py-3 font-medium text-white">INV-2024-002</td>
+                              <td class="px-4 py-3">Global Logistics</td>
+                              <td class="px-4 py-3">Oct 26, 2024</td>
+                              <td class="px-4 py-3 text-white">$3,450.00</td>
+                              <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-amber-500/10 px-2 py-1 text-xs font-medium text-amber-400 ring-1 ring-inset ring-amber-500/20">Pending</span></td>
+                            </tr>
+                            <tr class="hover:bg-white/5 transition-colors">
+                              <td class="px-4 py-3 font-medium text-white">INV-2024-003</td>
+                              <td class="px-4 py-3">Creative Studio X</td>
+                              <td class="px-4 py-3">Oct 28, 2024</td>
+                              <td class="px-4 py-3 text-white">$8,200.00</td>
+                              <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-sky-500/10 px-2 py-1 text-xs font-medium text-sky-400 ring-1 ring-inset ring-sky-500/20">Processing</span></td>
+                            </tr>
+                            <tr class="hover:bg-white/5 transition-colors">
+                              <td class="px-4 py-3 font-medium text-white">INV-2024-004</td>
+                              <td class="px-4 py-3">Office Supplies Co.</td>
+                              <td class="px-4 py-3">Oct 29, 2024</td>
+                              <td class="px-4 py-3 text-white">$450.00</td>
+                              <td class="px-4 py-3"><span class="inline-flex items-center rounded-full bg-red-500/10 px-2 py-1 text-xs font-medium text-red-400 ring-1 ring-inset ring-red-500/20">Overdue</span></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Vendors Content -->
+                  <div data-section="vendors" class="tab-panel hidden space-y-6">
+                    <div class="grid gap-6 md:grid-cols-3">
+                      <div class="rounded-3xl border border-white/10 bg-black/40 p-5 shadow-lg backdrop-blur-lg hover:border-emerald-500/30 transition-colors cursor-pointer group">
+                        <div class="flex items-center gap-4 mb-4">
+                          <div class="h-12 w-12 rounded-full bg-gradient-to-br from-emerald-500/20 to-teal-500/20 flex items-center justify-center text-xl border border-white/10 group-hover:scale-110 transition-transform">T</div>
+                          <div>
+                            <h4 class="text-white font-medium font-geist">TechSolutions Inc.</h4>
+                            <p class="text-xs text-slate-400">Software & IT</p>
+                          </div>
+                        </div>
+                        <div class="space-y-2 text-sm text-slate-400">
+                          <div class="flex justify-between">
+                            <span>Total Spend</span>
+                            <span class="text-white font-medium">$145k</span>
+                          </div>
+                          <div class="flex justify-between">
+                            <span>Active Contracts</span>
+                            <span class="text-white font-medium">2</span>
+                          </div>
+                          <div class="pt-2 border-t border-white/5 flex justify-between text-xs">
+                            <span>Next Renewal</span>
+                            <span class="text-emerald-400">Jan 2025</span>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- More vendor cards can go here -->
+                      <div class="rounded-3xl border border-white/10 bg-black/40 p-5 shadow-lg backdrop-blur-lg hover:border-indigo-500/30 transition-colors cursor-pointer group">
+                        <div class="flex items-center gap-4 mb-4">
+                          <div class="h-12 w-12 rounded-full bg-gradient-to-br from-indigo-500/20 to-purple-500/20 flex items-center justify-center text-xl border border-white/10 group-hover:scale-110 transition-transform">G</div>
+                          <div>
+                            <h4 class="text-white font-medium font-geist">Global Logistics</h4>
+                            <p class="text-xs text-slate-400">Shipping & Freight</p>
+                          </div>
+                        </div>
+                        <div class="space-y-2 text-sm text-slate-400">
+                          <div class="flex justify-between">
+                            <span>Total Spend</span>
+                            <span class="text-white font-medium">$89k</span>
+                          </div>
+                          <div class="flex justify-between">
+                            <span>Active Contracts</span>
+                            <span class="text-white font-medium">1</span>
+                          </div>
+                          <div class="pt-2 border-t border-white/5 flex justify-between text-xs">
+                            <span>Next Renewal</span>
+                            <span class="text-amber-400">Nov 2024</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Claims Content (Management Style) -->
+                   <div data-section="claims" class="tab-panel hidden space-y-6">
+                    <!-- Workload Summary -->
+                    <div class="grid gap-4 md:grid-cols-4">
+                        <div class="rounded-xl border border-white/10 bg-white/5 p-3 flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 uppercase tracking-wider">My Tasks</p>
+                                <p class="text-xl font-bold text-white">12</p>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-white/10 bg-white/5 p-3 flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-amber-500/20 text-amber-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M3.62 15a2 2 0 0 0 1.8 1H21"/><path d="M21 8H6.2a2 2 0 0 0-1.8 1L2.4 15"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 uppercase tracking-wider">Pending Review</p>
+                                <p class="text-xl font-bold text-white">5</p>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-white/10 bg-white/5 p-3 flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-sky-500/20 text-sky-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 uppercase tracking-wider">Unassigned</p>
+                                <p class="text-xl font-bold text-white">3</p>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-white/10 bg-white/5 p-3 flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-rose-500/20 text-rose-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 uppercase tracking-wider">Overdue</p>
+                                <p class="text-xl font-bold text-white">2</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Management Board -->
+                    <div class="rounded-3xl border border-white/10 bg-black/40 shadow-2xl backdrop-blur-lg overflow-hidden flex flex-col h-[600px]">
+                        <!-- Toolbar -->
+                        <div class="border-b border-white/10 p-4 flex flex-wrap items-center justify-between gap-y-4 bg-white/5">
+                            <div class="flex gap-4">
+                                <button class="text-sm font-medium text-white border-b-2 border-emerald-500 pb-4 -mb-4.5">Active Queue</button>
+                                <button class="text-sm font-medium text-slate-400 hover:text-white transition-colors">Resolved</button>
+                                <button class="text-sm font-medium text-slate-400 hover:text-white transition-colors">All Claims</button>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button class="flex items-center gap-2 rounded-lg bg-emerald-500 text-white px-4 py-1.5 text-xs font-medium hover:bg-emerald-600 transition-colors shadow-lg shadow-emerald-500/20">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                                    Create Claim
+                                </button>
+                                <div class="relative hidden sm:block">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+                                    <input type="text" placeholder="Filter claims..." class="h-8 w-48 rounded-lg bg-black/20 border border-white/10 pl-9 pr-3 text-xs text-white placeholder:text-slate-500 focus:border-emerald-500/50 focus:outline-none">
+                                </div>
+                                <button class="flex items-center gap-2 rounded-lg border border-white/10 px-3 py-1.5 text-xs text-slate-300 hover:bg-white/5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>
+                                    Sort
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Task List -->
+                        <div class="flex-1 overflow-y-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="text-xs uppercase text-slate-500 font-geist bg-white/5 sticky top-0 z-10 backdrop-blur-md">
+                                    <tr>
+                                        <th class="px-6 py-3 font-medium w-16">Prio</th>
+                                        <th class="px-6 py-3 font-medium">Claim Details</th>
+                                        <th class="px-6 py-3 font-medium">Vendor</th>
+                                        <th class="px-6 py-3 font-medium">Stage</th>
+                                        <th class="px-6 py-3 font-medium">Assignee</th>
+                                        <th class="px-6 py-3 font-medium text-right">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-white/5">
+                                    <!-- Item 1 -->
+                                    <tr class="hover:bg-white/5 transition-colors group cursor-pointer">
+                                        <td class="px-6 py-4">
+                                            <div class="h-2 w-2 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.6)]"></div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="font-medium text-white">CLM-8821</span>
+                                                <span class="text-xs text-slate-400">Damaged Goods • $12,450</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-slate-300">TechSolutions Inc.</td>
+                                        <td class="px-6 py-4">
+                                            <span class="inline-flex items-center rounded-md bg-amber-500/10 px-2 py-1 text-xs font-medium text-amber-400 ring-1 ring-inset ring-amber-500/20">Vendor Response</span>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <img class="h-6 w-6 rounded-full object-cover border border-white/10" src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/9bf583f7-9a93-46c4-bb0a-4effddb01c86_320w.webp" alt="Avatar">
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Approve">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M20 6 9 17l-5-5"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Reject">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="View Details">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Item 2 -->
+                                    <tr class="hover:bg-white/5 transition-colors group cursor-pointer">
+                                        <td class="px-6 py-4">
+                                            <div class="h-2 w-2 rounded-full bg-amber-500"></div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="font-medium text-white">CLM-8820</span>
+                                                <span class="text-xs text-slate-400">Late Delivery • $3,200</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-slate-300">Global Logistics</td>
+                                        <td class="px-6 py-4">
+                                            <span class="inline-flex items-center rounded-md bg-sky-500/10 px-2 py-1 text-xs font-medium text-sky-400 ring-1 ring-inset ring-sky-500/20">Processing</span>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <div class="h-6 w-6 rounded-full bg-slate-700 flex items-center justify-center text-[10px] text-white border border-white/10">JS</div>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Approve">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M20 6 9 17l-5-5"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Reject">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="View Details">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Item 3 -->
+                                    <tr class="hover:bg-white/5 transition-colors group cursor-pointer">
+                                        <td class="px-6 py-4">
+                                            <div class="h-2 w-2 rounded-full bg-slate-500"></div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="font-medium text-white">CLM-8819</span>
+                                                <span class="text-xs text-slate-400">Pricing Error • $150</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-slate-300">Office Supplies Co.</td>
+                                        <td class="px-6 py-4">
+                                            <span class="inline-flex items-center rounded-md bg-white/10 px-2 py-1 text-xs font-medium text-slate-300 ring-1 ring-inset ring-white/20">New</span>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <span class="text-xs text-slate-500 italic">Unassigned</span>
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Assign to me">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="View Details">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <!-- Item 4 -->
+                                    <tr class="hover:bg-white/5 transition-colors group cursor-pointer">
+                                        <td class="px-6 py-4">
+                                            <div class="h-2 w-2 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.6)]"></div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <div class="flex flex-col">
+                                                <span class="font-medium text-white">CLM-8815</span>
+                                                <span class="text-xs text-slate-400">Warranty • $8,900</span>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 text-slate-300">TechSolutions Inc.</td>
+                                        <td class="px-6 py-4">
+                                            <span class="inline-flex items-center rounded-md bg-rose-500/10 px-2 py-1 text-xs font-medium text-rose-400 ring-1 ring-inset ring-rose-500/20">Escalated</span>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <img class="h-6 w-6 rounded-full object-cover border border-white/10" src="https://hoirqrkdgbmvpwutwuwj-all.supabase.co/storage/v1/object/public/assets/assets/9bf583f7-9a93-46c4-bb0a-4effddb01c86_320w.webp" alt="Avatar">
+                                        </td>
+                                        <td class="px-6 py-4 text-right">
+                                            <div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Approve">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M20 6 9 17l-5-5"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="Reject">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-rose-400"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                                                </button>
+                                                <button class="p-1.5 rounded-md hover:bg-white/10 text-slate-400 hover:text-white" title="View Details">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- Pagination -->
+                        <div class="border-t border-white/10 bg-white/5 p-4 flex items-center justify-between text-xs text-slate-400">
+                            <span>Showing 1-4 of 12 active claims</span>
+                            <div class="flex gap-2">
+                                <button class="px-3 py-1 rounded hover:bg-white/10 disabled:opacity-50" disabled>Previous</button>
+                                <button class="px-3 py-1 rounded hover:bg-white/10 text-white">Next</button>
+                            </div>
+                        </div>
+                    </div>
+                   </div>
+
+                  <!-- Aging Reports Content -->
+                  <div data-section="aging" class="tab-panel hidden space-y-6">
+                     <div class="grid gap-6 md:grid-cols-4">
+                        <div class="rounded-2xl border border-white/10 bg-black/40 p-4 text-center">
+                            <div class="text-xs text-slate-400 mb-1">0-30 Days</div>
+                            <div class="text-xl font-bold text-emerald-400">$1.2M</div>
+                        </div>
+                        <div class="rounded-2xl border border-white/10 bg-black/40 p-4 text-center">
+                            <div class="text-xs text-slate-400 mb-1">31-60 Days</div>
+                            <div class="text-xl font-bold text-sky-400">$450k</div>
+                        </div>
+                        <div class="rounded-2xl border border-white/10 bg-black/40 p-4 text-center">
+                            <div class="text-xs text-slate-400 mb-1">61-90 Days</div>
+                            <div class="text-xl font-bold text-amber-400">$120k</div>
+                        </div>
+                         <div class="rounded-2xl border border-white/10 bg-black/40 p-4 text-center">
+                            <div class="text-xs text-slate-400 mb-1">90+ Days</div>
+                            <div class="text-xl font-bold text-rose-400">$45k</div>
+                        </div>
+                     </div>
+                     <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-2xl backdrop-blur-lg">
+                        <h3 class="text-lg font-semibold text-white font-geist mb-6">Aging Trend Analysis</h3>
+                         <!-- Placeholder for a chart -->
+                         <div class="h-48 w-full flex items-end justify-between gap-2">
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[40%] relative group hover:bg-emerald-500/30 transition-colors">
+                                <div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs text-white opacity-0 group-hover:opacity-100 transition-opacity">40%</div>
+                            </div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[55%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[45%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[60%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[50%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[65%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[75%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[80%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[70%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[85%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[90%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                            <div class="w-full bg-emerald-500/20 rounded-t-lg h-[95%] relative group hover:bg-emerald-500/30 transition-colors"></div>
+                         </div>
+                         <div class="flex justify-between text-xs text-slate-500 mt-2">
+                             <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+                             <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                         </div>
+                     </div>
+                  </div>
+
+                  <!-- Provision Content -->
+                  <div data-section="provision" class="tab-panel hidden space-y-6">
+                    <div class="rounded-2xl border border-white/10 bg-gradient-to-r from-indigo-900/50 to-purple-900/50 p-6">
+                        <div class="flex items-center gap-4">
+                             <div class="p-3 rounded-full bg-white/10">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-indigo-300"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                             </div>
+                             <div>
+                                <h3 class="text-xl font-semibold text-white">Total Provision</h3>
+                                <p class="text-indigo-200">$3,450,200.00</p>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="grid gap-6 md:grid-cols-2">
+                         <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-lg backdrop-blur-lg">
+                            <h4 class="text-white font-medium mb-4">Provision by Category</h4>
+                            <ul class="space-y-3">
+                                <li class="flex justify-between items-center p-2 hover:bg-white/5 rounded-lg transition-colors">
+                                    <span class="text-slate-300 text-sm">Bad Debt</span>
+                                    <span class="text-white font-medium">$1.2M</span>
+                                </li>
+                                <li class="flex justify-between items-center p-2 hover:bg-white/5 rounded-lg transition-colors">
+                                    <span class="text-slate-300 text-sm">Returns Reserve</span>
+                                    <span class="text-white font-medium">$850k</span>
+                                </li>
+                                <li class="flex justify-between items-center p-2 hover:bg-white/5 rounded-lg transition-colors">
+                                    <span class="text-slate-300 text-sm">Warranty</span>
+                                    <span class="text-white font-medium">$1.4M</span>
+                                </li>
+                            </ul>
+                         </div>
+                         <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-lg backdrop-blur-lg">
+                            <h4 class="text-white font-medium mb-4">Recent Adjustments</h4>
+                            <div class="space-y-4">
+                                <div class="flex gap-3">
+                                    <div class="mt-1 h-2 w-2 rounded-full bg-emerald-400"></div>
+                                    <div>
+                                        <p class="text-sm text-white">Q3 Adjustment</p>
+                                        <p class="text-xs text-slate-400">Increased by 5% due to market volatility.</p>
+                                    </div>
+                                </div>
+                                 <div class="flex gap-3">
+                                    <div class="mt-1 h-2 w-2 rounded-full bg-rose-400"></div>
+                                    <div>
+                                        <p class="text-sm text-white">Write-off</p>
+                                        <p class="text-xs text-slate-400">Client X insolvency processed.</p>
+                                    </div>
+                                </div>
+                            </div>
+                         </div>
+                    </div>
+                  </div>
+
+                  <!-- Reminders Content -->
+                  <div data-section="reminders" class="tab-panel hidden space-y-6">
+                     <div class="space-y-4">
+                        <div class="flex items-start gap-4 rounded-xl border border-white/10 bg-black/40 p-4 hover:border-amber-500/50 transition-colors group">
+                            <div class="mt-1 text-amber-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-white font-medium text-sm">Review Pending Invoices</h4>
+                                <p class="text-slate-400 text-xs mt-1">5 invoices require approval before EOD.</p>
+                            </div>
+                            <button class="px-3 py-1 rounded-full bg-white/5 text-xs text-white hover:bg-white/10 border border-white/10">Action</button>
+                        </div>
+                        <div class="flex items-start gap-4 rounded-xl border border-white/10 bg-black/40 p-4 hover:border-emerald-500/50 transition-colors group">
+                            <div class="mt-1 text-emerald-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-white font-medium text-sm">Vendor Contract Renewal</h4>
+                                <p class="text-slate-400 text-xs mt-1">TechSolutions Inc. contract expires in 30 days.</p>
+                            </div>
+                            <button class="px-3 py-1 rounded-full bg-white/5 text-xs text-white hover:bg-white/10 border border-white/10">Review</button>
+                        </div>
+                        <div class="flex items-start gap-4 rounded-xl border border-white/10 bg-black/40 p-4 hover:border-sky-500/50 transition-colors group">
+                            <div class="mt-1 text-sky-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-white font-medium text-sm">Team Meeting</h4>
+                                <p class="text-slate-400 text-xs mt-1">Monthly finance review scheduled for tomorrow at 10 AM.</p>
+                            </div>
+                            <button class="px-3 py-1 rounded-full bg-white/5 text-xs text-white hover:bg-white/10 border border-white/10">Details</button>
+                        </div>
+                     </div>
+
+                  </div>
+
+                  <div data-section="settings" class="tab-panel hidden space-y-6">
+                    <div class="grid gap-6 md:grid-cols-2">
+                      <!-- Profile Settings -->
+                      <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-lg backdrop-blur-lg">
+                         <div class="flex items-center gap-4 mb-6">
+                            <div class="relative">
+                                <img class="h-16 w-16 rounded-2xl object-cover border border-white/10" src="profile.jpg" alt="profile">
+                                <button class="absolute -bottom-1 -right-1 bg-emerald-500 rounded-full p-1 text-black border border-black">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                </button>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-white font-geist">Jorge Espigares</h3>
+                                <p class="text-xs text-slate-400">Vendor Receivables Lead</p>
+                                <span class="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-400 border border-emerald-500/20 mt-2">
+                                    <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Active
+                                </span>
+                            </div>
+                         </div>
+                         <div class="space-y-4">
+                            <div>
+                                <label class="text-[11px] uppercase tracking-wider text-slate-500 font-bold">Role & Permissions</label>
+                                <div class="mt-2 p-3 rounded-xl border border-white/5 bg-white/5 flex justify-between items-center">
+                                    <span class="text-sm text-slate-300">Admin Access</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-400"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                            </div>
+                         </div>
+                      </div>
+
+                      <!-- Preferences -->
+                      <div class="rounded-3xl border border-white/10 bg-black/40 p-6 shadow-lg backdrop-blur-lg">
+                        <h3 class="text-sm uppercase tracking-wide text-slate-400 mb-4 font-bold">System Preferences</h3>
+                        <div class="space-y-3">
+                            <label class="flex items-center justify-between p-3 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 transition cursor-pointer group">
+                                <div class="flex items-center gap-3">
+                                    <div class="p-2 rounded-lg bg-indigo-500/20 text-indigo-300 group-hover:text-indigo-200 group-hover:bg-indigo-500/30 transition">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-white font-medium">Smart Notifications</p>
+                                        <p class="text-[10px] text-slate-400">AI-driven priority alerts</p>
+                                    </div>
+                                </div>
+                                <div class="relative inline-flex h-5 w-9 items-center rounded-full bg-emerald-500">
+                                    <span class="translate-x-5 inline-block h-3 w-3 transform rounded-full bg-white transition"/>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center justify-between p-3 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 transition cursor-pointer group">
+                                <div class="flex items-center gap-3">
+                                    <div class="p-2 rounded-lg bg-rose-500/20 text-rose-300 group-hover:text-rose-200 group-hover:bg-rose-500/30 transition">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M12 2v2"/><path d="M12 22v-2"/><path d="m17 20.66-1-1.73"/><path d="M11 10.27 7 3.34"/><path d="m20.66 17-1.73-1"/><path d="m3.34 7 1.73 1"/><path d="M14 12h8"/><path d="M2 12h2"/><path d="m20.66 7-1.73 1"/><path d="m3.34 17 1.73-1"/><path d="m17 3.34-1 1.73"/><path d="m11 13.73-4 6.93"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-white font-medium">Auto-Escalation</p>
+                                        <p class="text-[10px] text-slate-400">Forward overdue > 48h</p>
+                                    </div>
+                                </div>
+                                <div class="relative inline-flex h-5 w-9 items-center rounded-full bg-white/10">
+                                    <span class="translate-x-1 inline-block h-3 w-3 transform rounded-full bg-white transition"/>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center justify-between p-3 rounded-xl border border-white/5 bg-white/5 hover:bg-white/10 transition cursor-pointer group">
+                                <div class="flex items-center gap-3">
+                                    <div class="p-2 rounded-lg bg-cyan-500/20 text-cyan-300 group-hover:text-cyan-200 group-hover:bg-cyan-500/30 transition">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-white font-medium">Compact View</p>
+                                        <p class="text-[10px] text-slate-400">Increase data density</p>
+                                    </div>
+                                </div>
+                                <div class="relative inline-flex h-5 w-9 items-center rounded-full bg-emerald-500">
+                                    <span class="translate-x-5 inline-block h-3 w-3 transform rounded-full bg-white transition"/>
+                                </div>
+                            </label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div data-section="help" class="tab-panel hidden space-y-6">
+                    <div class="rounded-3xl border border-white/10 bg-black/40 p-8 shadow-lg backdrop-blur-lg text-center">
+                        <h3 class="text-xl font-semibold text-white font-geist mb-2">How can we help?</h3>
+                        <p class="text-slate-400 text-sm mb-6">Search for articles, guides, and troubleshooting tips.</p>
+                        <div class="relative max-w-md mx-auto">
+                            <input type="text" placeholder="Search for help (e.g., 'claim rejection', 'SLA')" class="w-full bg-white/5 border border-white/10 rounded-full px-5 py-3 text-sm text-white focus:outline-none focus:border-emerald-500/50 transition shadow-inner">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute right-4 top-3.5 text-slate-500"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        </div>
+                    </div>
+
+                    <div class="grid gap-4 md:grid-cols-3">
+                        <div class="rounded-2xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="h-10 w-10 rounded-full bg-emerald-500/10 flex items-center justify-center mb-4 text-emerald-400 group-hover:bg-emerald-500/20 transition">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                            </div>
+                            <h4 class="text-white font-medium text-sm mb-1">Documentation</h4>
+                            <p class="text-xs text-slate-400">Guides on claim processing and vendor management.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="h-10 w-10 rounded-full bg-sky-500/10 flex items-center justify-center mb-4 text-sky-400 group-hover:bg-sky-500/20 transition">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.29-5.29a.49.49 0 0 0-.7-.7l-5.29 5.29"/><path d="M15.29 7.71 9 14 5 10l9-9a1 1 0 0 1 1.4 1.4L14 3.83"/><path d="M22 17v1c0 .5-.5 1-1 1H3c-.5 0-1-.5-1-1v-1"/></svg>
+                            </div>
+                            <h4 class="text-white font-medium text-sm mb-1">API Reference</h4>
+                            <p class="text-xs text-slate-400">Integrate your ERP with our claims engine.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/10 bg-white/5 p-5 hover:bg-white/10 transition cursor-pointer group">
+                            <div class="h-10 w-10 rounded-full bg-amber-500/10 flex items-center justify-center mb-4 text-amber-400 group-hover:bg-amber-500/20 transition">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <h4 class="text-white font-medium text-sm mb-1">Chat Support</h4>
+                            <p class="text-xs text-slate-400">Real-time assistance from our finance experts.</p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-3xl border border-white/10 bg-gradient-to-r from-slate-900 to-slate-800 p-6 flex items-center justify-between">
+                        <div>
+                            <h4 class="text-white font-medium text-sm">Still need help?</h4>
+                            <p class="text-xs text-slate-400 mt-1">Our support team is available 24/7.</p>
+                        </div>
+                        <button class="px-4 py-2 rounded-xl bg-white text-slate-900 text-xs font-bold hover:bg-slate-200 transition shadow-lg">Contact Support</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div class="fixed bottom-4 right-6 flex items-center gap-2 rounded-full bg-black/50 px-4 py-2 text-[11px] tracking-wide text-white/80 font-geist backdrop-blur-sm border border-white/10 shadow-[0_14px_40px_-20px_rgba(0,0,0,0.7)]">
+    <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-white/10 border border-white/20 text-xs text-emerald-300">
+      ✦
+    </span>
+    Made by BPA
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide && lucide.createIcons) lucide.createIcons();
+    });
+
+    const toggleSidebar = document.getElementById('toggleSidebar');
+    const sidebar = document.getElementById('sidebar');
+    if (toggleSidebar && sidebar) {
+      toggleSidebar.addEventListener('click', () => {
+        sidebar.classList.toggle('hidden');
+      });
+    }
+
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    const navSections = document.querySelectorAll('.nav-section');
+
+    function selectSection(name) {
+    const sectionNameMap = {
+      'dashboard': 'Monthly performance summary',
+      'invoices': 'Invoices Overview',
+      'vendors': 'Vendor Management',
+      'claims': 'Claims Management',
+      'aging': 'Aging Reports',
+      'provision': 'Provision Details',
+      'reminders': 'Action Items & Reminders',
+      'settings': 'Settings & Controls',
+      'help': 'Help Center'
+    };
+
+      const titleElement = document.querySelector('h2.text-2xl');
+      if (titleElement && sectionNameMap[name]) {
+        titleElement.textContent = sectionNameMap[name];
+      }
+
+      tabPanels.forEach(panel => {
+        const isSelected = panel.getAttribute('data-section') === name;
+        if (isSelected) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('animate-fade-in-panel');
+            void panel.offsetWidth; // Trigger reflow
+            panel.classList.add('animate-fade-in-panel');
+        } else {
+            panel.classList.add('hidden');
+        }
+      });
+      tabButtons.forEach(button => {
+        const isActive = button.getAttribute('data-tab') === name;
+        button.classList.toggle('text-white', isActive);
+        button.classList.toggle('bg-emerald-500/30', isActive);
+        button.classList.toggle('text-slate-200', !isActive);
+      });
+      navSections.forEach(nav => {
+        const isActive = nav.getAttribute('data-section') === name;
+        nav.classList.toggle('bg-white/10', isActive);
+        nav.classList.toggle('text-white', isActive);
+        nav.classList.toggle('text-slate-300', !isActive);
+      });
+    }
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        selectSection(button.getAttribute('data-tab'));
+      });
+    });
+    navSections.forEach(nav => {
+      nav.addEventListener('click', (event) => {
+        event.preventDefault();
+        selectSection(nav.getAttribute('data-section'));
+      });
+    });
+
+    selectSection('dashboard');
+    const filtersDropdown = document.getElementById('filtersDropdown');
+    const filtersPanel = document.getElementById('filtersPanel');
+    if (filtersDropdown && filtersPanel) {
+      filtersDropdown.addEventListener('click', (event) => {
+        event.stopPropagation();
+        filtersPanel.classList.toggle('hidden');
+      });
+      document.addEventListener('click', () => {
+        filtersPanel.classList.add('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
+
