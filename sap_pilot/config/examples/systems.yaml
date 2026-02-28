@@ -1,0 +1,27 @@
+# SAP Pilot Configuration Example
+# Copy to config/systems.yaml and adjust for your SAP systems.
+
+systems:
+  PRD:
+    connection: "PRD [Production]"  # Must match SAP Logon entry name exactly
+    client: "100"
+    language: "EN"
+    max_sessions: 3  # SAP 6.8 typically supports up to 3
+    credentials:
+      source: "env"  # Options: "env", "keyring", "prompt"
+      user_var: "SAP_USER_PRD"
+      password_var: "SAP_PASSWORD_PRD"
+
+  DEV:
+    connection: "DEV [Development]"
+    client: "200"
+    language: "EN"
+    max_sessions: 3
+    credentials:
+      source: "prompt"  # Will ask at runtime
+
+defaults:
+  on_error: "skip_and_log"  # Options: "skip_and_log", "abort", "pause"
+  screenshot_dir: "screenshots"
+  log_dir: "logs"
+  checkpoint_dir: "checkpoints"
